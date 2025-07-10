@@ -17,6 +17,8 @@
 - [Jasper](https://www.jasper.ai) - Jasper is the best AI writer and AI art generator for teams with over 3,000 5-star reviews. Create blog posts, marketing copy, and AI-generated images fast.
 - [Surfer](https://surferseo.com) - Use Surfer to research, write, optimize, and audit! Everything you need to create a comprehensive content strategy that yields real results is right here.
 - [Synthesia](https://www.synthesia.io) - Create videos from plain text in minutes. Synthesia is an AI video creation platform. Thousands of companies use it to create videos in 120 languages, saving up to 80% of their time and budget.
+- [Serplux](https://serplux.com/) - Use Serplux to research, write, optimize, and audit! Everything you need to create a comprehensive content strategy that yields real results is right here.
+- 
 
 ## Developer
 
@@ -33,6 +35,8 @@
 
 - [Midjourney](https://www.midjourney.com) - An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 - [DALL-E 2](https://openai.com/product/dall-e-2) - DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
+- [Serplux's Blog Image Generator](https://serplux.com/premium/agent/blog-image-generator) - Generate Image Using URL or Content.
+- 
 
 ## Audio
 
