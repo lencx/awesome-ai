@@ -33,6 +33,7 @@
 
 - [Midjourney](https://www.midjourney.com) - An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 - [DALL-E 2](https://openai.com/product/dall-e-2) - DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
+- [Gempix2](https://gempix2.site) - Free AI image generation platform with text-to-image, AI editing, and video generation support using second-generation Nano Banana model. No registration required.
 
 ## Audio
 
