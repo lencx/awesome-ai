@@ -22,7 +22,9 @@
 
 - [GitHub Copilot](https://github.com/features/copilot) - GitHub Copilot uses the OpenAI Codex to suggest code and entire functions in real-time, right from your editor.
 - [GitHub Copilot X](https://github.com/features/preview/copilot-x) - With chat and terminal interfaces, support for pull requests, and early adoption of OpenAI’s GPT-4, GitHub Copilot X is our vision for the future of AI-powered software development. Integrated into every part of your workflow.
+- [Innostax Tech LLC](https://innostax.com) - AI-native managed engineering pods with production-ready development guardrails.
 - [Markprompt](https://markprompt.com) - Open-source GPT-4 platform for Markdown, Markdoc and MDX with built-in analytics
+
 
 ## Design
 
