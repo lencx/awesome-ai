@@ -1,6 +1,7 @@
 # Awesome AI
 
 - [Art](./ART.md)
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Claude Code multi-agent orchestration with automated delegation and quality gates. MIT licensed.
 
 ---
 
