@@ -33,6 +33,7 @@
 
 - [Midjourney](https://www.midjourney.com) - An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 - [DALL-E 2](https://openai.com/product/dall-e-2) - DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
+- [igly.ai](https://igly.ai) - AI image editing platform for background removal, inpainting, upscaling, and generative fill. [Demo](https://www.youtube.com/watch?v=HB2E1WZ12is).
 
 ## Audio
 
