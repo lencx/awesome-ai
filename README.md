@@ -16,6 +16,7 @@
 - [Copy.ai](https://www.copy.ai) - Get great copy that sells. `Copy.ai` is an AI-powered copywriter that generates high-quality copy for your business. Get started for free, no credit card required! Marketing simplified!
 - [Jasper](https://www.jasper.ai) - Jasper is the best AI writer and AI art generator for teams with over 3,000 5-star reviews. Create blog posts, marketing copy, and AI-generated images fast.
 - [Surfer](https://surferseo.com) - Use Surfer to research, write, optimize, and audit! Everything you need to create a comprehensive content strategy that yields real results is right here.
+- [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
 - [Synthesia](https://www.synthesia.io) - Create videos from plain text in minutes. Synthesia is an AI video creation platform. Thousands of companies use it to create videos in 120 languages, saving up to 80% of their time and budget.
 
 ## Developer
