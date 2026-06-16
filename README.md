@@ -33,6 +33,7 @@
 
 - [Midjourney](https://www.midjourney.com) - An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 - [DALL-E 2](https://openai.com/product/dall-e-2) - DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
+- [Seedream AI Studio](https://seedream4.video/) - Multi-model AI image generation platform powered by ByteDance Seedream 5.0/4.5/4.0, ranked #1 in AI Image Arena. Supports up to 10 reference images and one-click video generation via Kling 2.1. Free tier available.
 
 ## Audio
 
