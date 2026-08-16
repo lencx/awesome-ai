@@ -47,3 +47,4 @@
 
 - [Runway](https://runwayml.com) - Explore more than 30+ AI powered creative tools to ideate, generate and edit content like never before.
 - [Fliki](https://fliki.ai) - Create text to video and text to speech content with ai powered voices in minutes. Get started today and create videos and voiceovers with life-like AI voices!
+- [videos.social](https://videos.social/?utm_source=lencx-awesome-ai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. Packs from $10. 1 credit = 1 render.
