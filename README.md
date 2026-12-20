@@ -43,6 +43,7 @@
 - [Riffusion](https://www.riffusion.com) - Stable diffusion for real-time music generation.
 - [Pollinations.AI](https://pollinations.ai) - Pollinations is a platform to generate media with the help of AI. Here you can create customized, royalty-free pieces of audio, images, 3D objects and soon fully immersive 3D environments on the fly.
 - [Coqui.AI](https://coqui.ai/) - This platform offers quick and easy voice cloning from 3 seconds of audio or the option to design a dream voice using generative AI. With a growing selection of AI voices, users can easily tune the style, pace, and emotions of any voice to their liking.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 ## Video
 
 - [Runway](https://runwayml.com) - Explore more than 30+ AI powered creative tools to ideate, generate and edit content like never before.
